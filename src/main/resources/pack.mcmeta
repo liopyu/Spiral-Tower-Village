@@ -2,20 +2,27 @@
   "pack": {
     "description": "Spiral Tower Village Resources",
     "pack_format": 15,
-    "supported_formats": [15, 128],
+    "supported_formats": [15, 2147483647],
     "min_format": 15,
-    "max_format": 128,
+    "max_format": 2147483647,
     "forge:server_data_pack_format": 12
   },
   "overlays": {
     "entries": [
       {
+        "formats": [121, 2147483647],
         "directory": "overlay_26_3",
         "min_format": [
-          128,
+          121,
           0
         ],
-        "max_format": 128
+        "max_format": 2147483647
+      },
+      {
+        "directory": "legacy_metadata",
+        "formats": 15,
+        "min_format": 15,
+        "max_format": 15
       }
     ]
   }
